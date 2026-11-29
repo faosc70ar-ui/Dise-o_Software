@@ -1,0 +1,9 @@
+package ejercicio_1;
+
+// Documento que permite representar contenido con formato.
+public class DocumentoEnriquecido implements Documento {
+    @Override
+    public void abrir() {
+        System.out.println("Abriendo documento enriquecido con formato...");
+    }
+}
